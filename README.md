@@ -11,6 +11,8 @@ Je conçois des applications web de A à Z : interface, API, base de données, t
 
 🎯 **Je recherche une alternance en développement web full-stack à partir de septembre 2027.**
 
+🌐 Mon portfolio : **[saifgsm.github.io](https://saifgsm.github.io)**
+
 ## 🧳 Bagages
 
 | Cabine | Contenu |
@@ -55,7 +57,7 @@ Je conçois des applications web de A à Z : interface, API, base de données, t
 
 ## 📬 Contact
 
-[LinkedIn](https://www.linkedin.com/in/sifeddine-gouasmia-191529373) · [sifourma102005@icloud.com](mailto:sifourma102005@icloud.com)
+🌐 [saifgsm.github.io](https://saifgsm.github.io) · [LinkedIn](https://www.linkedin.com/in/sifeddine-gouasmia-191529373) · [sifourma102005@icloud.com](mailto:sifourma102005@icloud.com) · [CV (PDF)](https://saifgsm.github.io/CV-Sifeddine-Gouasmia.pdf)
 
 <details>
 <summary>🛠️ Comment fonctionne le billet ?</summary>

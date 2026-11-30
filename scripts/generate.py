@@ -222,7 +222,7 @@ def render(data: dict, today: dt.date) -> str:
     out.append(text(sx + 140, 246, "SÉRIE", 9.5, 600, MUTED, spacing=1))
     out.append(text(sx + 140, 266, f"{cur} j", 17, 800))
     out.append(text(sx, 304, f"Mis à jour le {fr_date(today)}", 9.5, 500, MUTED))
-    out.append(text(sx, 318, "github.com/saifgsm", 9.5, 700, INK, family="mono"))
+    out.append(text(sx, 318, "saifgsm.github.io", 9.5, 700, INK, family="mono"))
 
     out.append("</svg>\n")
     return "\n  ".join(x for x in out if x)
